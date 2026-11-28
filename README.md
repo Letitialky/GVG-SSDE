@@ -1,52 +1,17 @@
-<<<<<<< HEAD
 
 <h2 align="center">Semantic-Spatial Discriminability Enhancement for Generalized Visual Grounding</h2>
 
 
 <p align="center">
   <a href="https://arxiv.org/abs/2608.30233" target="_blank"><img src="https://img.shields.io/badge/arXiv-2509.13747-b31b1b.svg?logo=arxiv&logoColor=white"></a>
-  <a href="https://huggingface.co/Dmmm997/InstanceVG" target="_blank"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Model-yellow.svg"></a>
+  <a href="https://huggingface.co/Letitia/GVG-SSDE" target="_blank"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Model-yellow.svg"></a>
 
-[//]: # (  <a href="https://huggingface.co/datasets/Dmmm997/InstanceVG_Data" target="_blank"><img src="https://img.shields.io/badge/Dataset-Available-brightgreen.svg"></a>)
-[//]: # (</p>)
-
-[//]: # ()
-[//]: # (<p align="center">)
-
-[//]: # (  <a href="https://dmmm1997.github.io/">Kaiyan Lei</a><sup>1</sup>,)
-
-[//]: # (  <a href="https://scholar.google.com/citations?hl=zh-CN&user=9c_ZcDcAAAAJ">Wenxuan Cheng</a><sup>1</sup>,)
-
-[//]: # (  <a href="https://scholar.google.com/citations?hl=zh-CN&user=lpFrrs8AAAAJ">Jiang-Jiang Liu</a><sup>2</sup>,)
-
-[//]: # (  <a href="https://scholar.google.com/citations?user=RLhH0jwAAAAJ&hl=zh-CN">Lingfeng Yang</a><sup>3</sup>,)
-
-[//]: # (  <a href="https://scholar.google.com/citations?user=Y6KtijIAAAAJ&hl=zh-CN">Zhenhua Feng</a><sup>4</sup>,)
-
-[//]: # (  <a href="https://automation.seu.edu.cn/ywk/list.htm">Wankou Yang</a><sup>1*</sup>,)
-
-[//]: # (  <a href="https://jingdongwang2017.github.io/">Jingdong Wang</a><sup>2</sup>)
-
-[//]: # (</p>)
-
-[//]: # ()
-[//]: # (<p align="center">)
-
-[//]: # (  <sup>1</sup>Southeast University &nbsp;&nbsp;)
-
-[//]: # (  <sup>2</sup>Baidu VIS &nbsp;&nbsp;)
-
-[//]: # (  <sup>3</sup>Jiangnan University &nbsp;&nbsp;)
-
-[//]: # (  <sup>4</sup>Nanjing University of Science and Technology)
-
-[//]: # (</p>)
 
 ---
 
 ## 📢 News
 - **[2026.7.11]** Accepted by ACM MM2026 🎉 .
-- **[2026.12.11]** Codes, pretrained models, and datasets are now released! 🎉 .
+- **[2026.11.28]** Codes, pretrained models, and datasets are now released! 🎉 .
 
 ---
 
