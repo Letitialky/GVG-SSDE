@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <h2 align="center">Semantic-Spatial Discriminability Enhancement for Generalized Visual Grounding</h2>
 
@@ -183,3 +184,6 @@ Our implementation builds upon
 * [InstanceVG](https://github.com/Dmmm1997/InstanceVG)
 
 We thank these excellent open-source projects for their contributions to the community.
+=======
+# GVG-SSDE
+>>>>>>> 1d6b93d59ce9d229907fdf447089ff7995059f79
