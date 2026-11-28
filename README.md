@@ -10,7 +10,7 @@
 ---
 
 ## 📢 News
-- **[2026.7.11]** Accepted by ACM MM2026 🎉 .
+- **[2026.7.11]** Accepted by ACM MM2026(poster) 🎉 .
 - **[2026.11.28]** Codes, pretrained models, and datasets are now released! 🎉 .
 
 ---
